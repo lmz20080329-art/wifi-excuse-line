@@ -1,3 +1,4 @@
+// Router confesses: the drop was a rescue, lights as alibi.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
